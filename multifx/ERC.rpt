@@ -1,0 +1,102 @@
+ERC report (2026-12-14T18:00:51, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(7100 mils, 3250 mils): Symbol Daisy_seed1 Pin 39 [VIN, Power input, Ligne]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(900 mils, 1600 mils): Symbol Alim_input1 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(2050 mils, 3450 mils): Symbol Input_line1 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-5-2.54_1x05_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(2900 mils, 7200 mils): Symbol J1 [Conn_01x05]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-3-2.54_1x03_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(3350 mils, 6200 mils): Symbol Pot_5 [Conn_01x03]
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(3450 mils, 7050 mils): Vertical Wire, length 50 mils
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(3450 mils, 7150 mils): Vertical Wire, length 50 mils
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-3-2.54_1x03_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(4600 mils, 6200 mils): Symbol Pot_3 [Conn_01x03]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-3-2.54_1x03_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(4600 mils, 7100 mils): Symbol Pot_4 [Conn_01x03]
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(4900 mils, 4500 mils): Horizontal Wire, length 50 mils
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(5150 mils, 7150 mils): Vertical Wire, length 50 mils
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(5850 mils, 4500 mils): Symbol Input_line2 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7050 mils, 2200 mils): Symbol Led_5 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7050 mils, 2500 mils): Symbol Led_6 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7150 mils, 550 mils): Symbol Led_7 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7150 mils, 850 mils): Symbol Led_2 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7150 mils, 1150 mils): Symbol Led_3 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7150 mils, 1450 mils): Symbol Led_1 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(7150 mils, 1850 mils): Symbol Led_4 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 700 mils): Symbol Button_7 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 1000 mils): Symbol Button_1 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 1300 mils): Symbol Button_2 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 1600 mils): Symbol Button_3 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 1900 mils): Symbol Button_4 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 2200 mils): Symbol Button_5 [Conn_01x02]
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-2-2.54_1x02_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(8100 mils, 2500 mils): Symbol Bouton_6 [Conn_01x02]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 3750 mils): Label '1'
+[multiple_net_names]:  et 7 sont attachés aux mêmes éléments.   a été choisi comme label  en netliste
+    ; warning
+    @(10400 mils, 4800 mils): Label ''
+    @(8850 mils, 5450 mils): Label '7'
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(9100 mils, 3100 mils): Horizontal Wire, length 350 mils
+[footprint_filter]: L'empreinte attribuée (terminalblock_phoenix_mpt-0,5-4-2.54_1x04_p2.54mm_horizontal) ne correspond pas aux filtres d'empreinte (Connector*:*_1x??_*)
+    ; warning
+    @(9900 mils, 3300 mils): Symbol I2C_screen1 [Conn_01x04]
+
+ ** ERC messages: 30  Errors 1  Warnings 29
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
